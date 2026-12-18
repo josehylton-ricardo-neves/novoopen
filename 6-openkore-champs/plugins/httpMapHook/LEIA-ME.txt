@@ -1,0 +1,72 @@
+LocalHttpDemo 1.1 - demonstracao HTTP local para OpenKore (Windows)
+================================================================
+
+Objetivo: exercitar um processo Perl auxiliar persistente, sem depender da IA.
+Este pacote nao substitui o httpMapHook nem trata autenticacao, CAPTCHA,
+conexao de jogo ou eventos de NPC. Nao modifica arquivos existentes.
+
+INSTALACAO
+1. Extraia o ZIP na pasta raiz APENAS do OpenKore do Champion (onde esta
+   openkore.pl). Mantenha as subpastas do ZIP.
+2. Confira se seu Perl possui os modulos necessarios em um CMD:
+   perl -MWin32::Process -MJSON::PP -MHTTP::Tiny -e "print qq(OK)"
+   Se houver erro, o modulo indicado precisa estar disponivel no Perl usado.
+3. Em control/sys.txt, confira loadPlugins. Se estiver em 1 (todos),
+   nao precisa alterar. Se estiver em 2 (lista), acrescente LocalHttpDemo.pl
+   a lista loadPlugins_list, preservando as entradas existentes.
+   Se estiver em 0, carregamento automatico esta desativado.
+4. Em um CMD aberto na raiz da instalacao, inicie o servidor de teste:
+   perl local_http_test\servidor_teste.pl
+   Mantenha essa janela aberta durante o teste. Este servidor e separado
+   do auxiliar, atende somente em 127.0.0.1:18765 e pode ser parado por Ctrl+C.
+5. Reinicie somente o OpenKore do Champion:
+   perl openkore.pl
+   O plugin deve registrar [LocalHttpDemo] Auxiliar local iniciado, PID ...
+6. Confira plugins\LocalHttpDemo\local_demo.log. O POST do servidor de teste
+   tem um atraso deliberado de 1,2 s; o GET deve responder quase imediatamente.
+   Ambos devem registrar HTTP 200. O intervalo de 120 s e contado apos o ciclo.
+7. Feche o OpenKore. O gerenciador solicita o encerramento do auxiliar ao
+   descarregar. Se o processo pai for encerrado a forca, o auxiliar monitora
+   o handle do pai e sai na proxima verificacao; se estiver em uma operacao
+   HTTP, precisa retornar dela antes de verificar novamente. O servidor de
+   teste iniciado manualmente nao e encerrado pelo gerenciador.
+
+CONFIGURACAO
+Arquivo plugins\LocalHttpDemo\local_demo.json. Lido na inicializacao do
+auxiliar. Para aplicar mudancas, reinicie a instalacao de teste.
+- enabled: true/false; se false, o auxiliar termina sem enviar requisicoes.
+- start_delay_seconds: 0 a 3600.
+- interval_seconds: 1 a 86400; padrao 120; pode usar 10 para teste rapido.
+- timeout_seconds: 1 a 10; padrao 5 (timeout de operacoes de socket,
+  nao limite absoluto de duracao de uma transacao).
+- delay_ms: 0 a 1000; padrao 120.
+- bodies: mensagens sinteticas "teste local N"; nome body_NN.
+- request1/request2: rotas fixas POST /demo/submit e GET /demo/status,
+  exclusivamente em 127.0.0.1:18765. Na v1.1, os metodos e URLs usados
+  no envio sao lidos do JSON, apos validacao das rotas locais permitidas.
+  URLs externas e headers nao permitidos sao rejeitados; proxies e
+  redirecionamentos desabilitados.
+
+ARQUIVOS
+LocalHttpDemo.pl: plugin gerenciador Windows, usa Win32::Process.
+local_demo_worker.txt: codigo Perl do auxiliar; extensao .txt evita que seja
+  carregado como plugin. Nao renomear para .pl.
+local_demo.json: configuracao da demonstracao.
+servidor_teste.pl: servidor HTTP local, executado separadamente.
+local_demo.log: gerado na primeira execucao (nao incluido no ZIP).
+
+REMOVER
+Feche o OpenKore do Champion, remova a pasta plugins\LocalHttpDemo e a
+pasta local_http_test; retire LocalHttpDemo.pl da lista de plugins se a
+alterou. Nenhum outro arquivo precisa ser modificado.
+
+VALIDACAO E LIMITACOES
+- Testados no Linux / Perl 5.40.1: servidor, dois ciclos completos do
+  auxiliar, rotacao das mensagens, saida apos finalizacao forcada do pai,
+  rejeicao de URL externa. Sintaxe do gerenciador conferida com stubs.
+- V1.1: chamadas HTTP usam os campos validados do JSON; teste local repetido.
+- Nao testado em Windows 10 nem na versao personalizada do OpenKore.
+- Nao promete encerramento instantaneo em caso de falha de energia ou
+  bloqueio prolongado de E/S. Nao reinicia o auxiliar automaticamente.
+- O plugin existente httpMapHook continua inalterado e pode continuar
+  causando atrasos se estiver ativo. Este teste nao corrige esse plugin.

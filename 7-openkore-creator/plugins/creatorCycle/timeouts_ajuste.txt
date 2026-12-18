@@ -1,0 +1,3 @@
+# Mescle no control/timeouts.txt DO CREATOR; nao duplique a chave.
+# Intervalo adicional local; o servidor continua determinando a cadencia aceita.
+ai_attack_after_skill 0.05

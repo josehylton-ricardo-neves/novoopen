@@ -1,0 +1,14 @@
+# Controle de buffs (1 = ativo, 0 = desativado)
+creatorCycleRequireBragi 1
+creatorCycleRequireServiceForYou 1
+creatorCycleReturnOnBragiEnd 1
+creatorCycleReturnOnServiceForYouEnd 1
+# 60 = pausa apos 60s sem receber todos os buffs; 0 = espera indefinida
+creatorCycleBuffWaitTimeout 60
+creatorCycleBuffPollInterval 0.25
+
+# Recuperacao apos morte
+creatorCycleAutoRespawn 1
+creatorCycleRespawnDelay 3
+creatorCycleRespawnRetry 10
+creatorCycleReturnDelay 1

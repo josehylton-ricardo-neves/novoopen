@@ -1,0 +1,21 @@
+# SkillRain v4 - exemplo para Bowling Bash
+# IMPORTANTE: com a v4, o modo 1 permite repeticoes quando a skill_use ativa
+# e DA MESMA habilidade; bloqueia Teleport, outras skills e storageAuto.
+skillRain 1
+skillRainSkill KN_BOWLINGBASH
+skillRainLevel 10
+skillRainDelayMs 100
+skillRainTarget monster
+skillRainGroundAt target
+skillRainRange 2
+skillRainOnlyAttacking 1
+skillRainMinSP 0
+skillRainSkipCasting 1
+skillRainFailPauseMs 250
+skillRainAllowSkillQueue 1
+skillRainLog 1
+
+# O OpenKore precisa selecionar e se aproximar do alvo:
+# attackUseWeapon 1
+# EVITE deixar outro attackSkillSlot Bowling Bash ativo no teste, pois pode
+# gerar requests duplicados e usar a fila padrao ao mesmo tempo.

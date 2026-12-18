@@ -1,0 +1,3 @@
+CreatorCycle v1.2: 26 verificacoes Perl com dependencias simuladas passaram.
+Inclui limite de retries, cancelamento normal, pausa por pagamento pendente, saldo alterado, outro NPC, chegada tardia ao mapa e reset do contador.
+Nao testado no servidor Thanatos RO.

@@ -1,0 +1,56 @@
+automacro AtivarAutolootAoEntrar {
+	OnCharLogIn 1
+	timeout 30
+	exclusive 1
+	overrideAI 1
+
+	call {
+		pause 1
+		do c \@autoloot 100
+		log ThanatosRO: comando autoloot enviado
+	}
+}
+
+
+automacro CorrigirSaidaCheffenia {
+    IsInMapAndCoordinate prontera 155 180
+    CheckOnAI auto, manual
+    timeout 5
+    call {
+        log [Cheffenia] Corrigindo posicao de retorno em Prontera.
+        do c \@go p
+    }
+}
+
+
+
+
+automacro ReequiparInfinityMace {
+    IsNotEquippedID rightHand 16038
+    InInventoryID 16038 >= 1
+    CheckOnAI auto, manual
+    timeout 10
+    call {
+        do eq &inventory(16038)
+    }
+}
+
+automacro escudo {
+    IsNotEquippedID leftHand 2115
+    InInventoryID 2115 >= 1
+    CheckOnAI auto, manual
+    timeout 10
+    call {
+        do eq &inventory(2115)
+    }
+}
+
+automacro elmo {
+    IsNotEquippedID topHead 400213
+    InInventoryID 400213 >= 1
+    CheckOnAI auto, manual
+    timeout 10
+    call {
+        do eq &inventory(400213)
+    }
+}

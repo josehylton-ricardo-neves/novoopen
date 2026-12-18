@@ -1,0 +1,320 @@
+2026-12-14 08:47:41 Auxiliar local iniciado. PID=11548 pai=9452
+2026-12-14 08:47:41 Ciclo local body_01
+2026-12-14 08:47:41 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 08:47:41 GET http://206.0.29.192:9001/get-auth-status -> HTTP 500; 0.159s
+2026-12-14 08:49:41 Ciclo local body_02
+2026-12-14 08:49:42 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.184s
+2026-12-14 08:49:42 GET http://206.0.29.192:9001/get-auth-status -> HTTP 500; 0.158s
+2026-12-14 08:51:42 Ciclo local body_03
+2026-12-14 08:51:42 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.166s
+2026-12-14 08:51:42 GET http://206.0.29.192:9001/get-auth-status -> HTTP 500; 0.162s
+2026-12-14 08:53:09 Pai encerrado; auxiliar finalizado.
+2026-12-14 08:53:13 Auxiliar local iniciado. PID=6900 pai=25944
+2026-12-14 08:53:13 Ciclo local body_01
+2026-12-14 08:53:13 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.166s
+2026-12-14 08:53:14 GET http://206.0.29.192:9001/get-auth-status -> HTTP 500; 0.158s
+2026-12-14 08:55:14 Ciclo local body_02
+2026-12-14 08:55:14 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.168s
+2026-12-14 08:55:14 GET http://206.0.29.192:9001/get-auth-status -> HTTP 500; 0.164s
+2026-12-14 08:57:14 Ciclo local body_03
+2026-12-14 08:57:14 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.160s
+2026-12-14 08:57:14 GET http://206.0.29.192:9001/get-auth-status -> HTTP 500; 0.158s
+2026-12-14 08:59:04 Pai encerrado; auxiliar finalizado.
+2026-12-14 09:06:11 Auxiliar local iniciado. PID=6960 pai=17932
+2026-12-14 09:06:11 Ciclo local body_01
+2026-12-14 09:06:11 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.162s
+2026-12-14 09:06:12 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.172s
+2026-12-14 09:06:58 Pai encerrado; auxiliar finalizado.
+2026-12-14 09:22:27 Auxiliar local iniciado. PID=11828 pai=12352
+2026-12-14 09:22:27 Ciclo local body_01
+2026-12-14 09:22:28 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 09:22:28 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.182s
+2026-12-14 09:24:28 Ciclo local body_02
+2026-12-14 09:24:28 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.179s
+2026-12-14 09:24:28 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.165s
+2026-12-14 09:26:28 Ciclo local body_03
+2026-12-14 09:26:29 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.170s
+2026-12-14 09:26:29 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.159s
+2026-12-14 09:28:29 Ciclo local body_04
+2026-12-14 09:28:29 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.161s
+2026-12-14 09:28:29 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.161s
+2026-12-14 09:29:21 Pai encerrado; auxiliar finalizado.
+2026-12-14 09:36:44 Auxiliar local iniciado. PID=8572 pai=14176
+2026-12-14 09:36:44 Ciclo local body_01
+2026-12-14 09:36:44 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.164s
+2026-12-14 09:36:44 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.167s
+2026-12-14 09:38:44 Ciclo local body_02
+2026-12-14 09:38:44 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.166s
+2026-12-14 09:38:45 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.167s
+2026-12-14 09:40:45 Ciclo local body_03
+2026-12-14 09:40:45 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.169s
+2026-12-14 09:40:45 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.172s
+2026-12-14 09:42:45 Ciclo local body_04
+2026-12-14 09:42:45 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.160s
+2026-12-14 09:42:45 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.172s
+2026-12-14 09:44:45 Ciclo local body_05
+2026-12-14 09:44:46 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.174s
+2026-12-14 09:44:46 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 09:46:46 Ciclo local body_06
+2026-12-14 09:46:46 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.224s
+2026-12-14 09:46:46 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.158s
+2026-12-14 09:48:46 Ciclo local body_01
+2026-12-14 09:48:47 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.162s
+2026-12-14 09:48:47 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 09:50:47 Ciclo local body_02
+2026-12-14 09:50:47 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.160s
+2026-12-14 09:50:47 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.159s
+2026-12-14 09:52:47 Ciclo local body_03
+2026-12-14 09:52:48 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.161s
+2026-12-14 09:52:48 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.167s
+2026-12-14 09:54:48 Ciclo local body_04
+2026-12-14 09:54:48 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.165s
+2026-12-14 09:54:48 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.184s
+2026-12-14 09:56:48 Ciclo local body_05
+2026-12-14 09:56:48 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.165s
+2026-12-14 09:56:49 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.158s
+2026-12-14 09:58:49 Ciclo local body_06
+2026-12-14 09:58:49 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.169s
+2026-12-14 09:58:49 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.169s
+2026-12-14 10:00:49 Ciclo local body_01
+2026-12-14 10:00:49 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 10:00:50 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.179s
+2026-12-14 10:02:50 Ciclo local body_02
+2026-12-14 10:02:50 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.252s
+2026-12-14 10:02:50 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 10:04:50 Ciclo local body_03
+2026-12-14 10:04:50 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.168s
+2026-12-14 10:04:51 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.188s
+2026-12-14 10:06:51 Ciclo local body_04
+2026-12-14 10:06:51 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.175s
+2026-12-14 10:06:51 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.168s
+2026-12-14 10:08:51 Ciclo local body_05
+2026-12-14 10:08:51 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.166s
+2026-12-14 10:08:52 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.170s
+2026-12-14 10:10:52 Ciclo local body_06
+2026-12-14 10:10:52 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.178s
+2026-12-14 10:10:52 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.201s
+2026-12-14 10:12:52 Ciclo local body_01
+2026-12-14 10:12:52 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.162s
+2026-12-14 10:12:53 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.173s
+2026-12-14 10:14:53 Ciclo local body_02
+2026-12-14 10:14:53 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.160s
+2026-12-14 10:14:53 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.162s
+2026-12-14 10:16:53 Ciclo local body_03
+2026-12-14 10:16:53 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.175s
+2026-12-14 10:16:54 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.159s
+2026-12-14 10:18:54 Ciclo local body_04
+2026-12-14 10:18:54 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.174s
+2026-12-14 10:18:54 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.161s
+2026-12-14 10:20:54 Ciclo local body_05
+2026-12-14 10:20:54 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.162s
+2026-12-14 10:20:54 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.159s
+2026-12-14 10:21:32 Pai encerrado; auxiliar finalizado.
+2026-12-14 10:29:51 Auxiliar local iniciado. PID=17964 pai=23832
+2026-12-14 10:29:51 Ciclo local body_01
+2026-12-14 10:29:51 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.174s
+2026-12-14 10:29:51 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 10:29:56 Pai encerrado; auxiliar finalizado.
+2026-12-14 10:30:37 Auxiliar local iniciado. PID=12212 pai=6492
+2026-12-14 10:30:37 Ciclo local body_01
+2026-12-14 10:30:37 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.162s
+2026-12-14 10:30:38 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 10:31:49 Pai encerrado; auxiliar finalizado.
+2026-12-14 10:33:40 Auxiliar local iniciado. PID=23568 pai=20572
+2026-12-14 10:33:40 Ciclo local body_01
+2026-12-14 10:33:40 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 10:33:41 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.180s
+2026-12-14 10:35:41 Ciclo local body_02
+2026-12-14 10:35:41 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.173s
+2026-12-14 10:35:41 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.167s
+2026-12-14 10:37:41 Ciclo local body_03
+2026-12-14 10:37:41 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.161s
+2026-12-14 10:37:42 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.173s
+2026-12-14 10:39:42 Ciclo local body_04
+2026-12-14 10:39:42 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.164s
+2026-12-14 10:39:42 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.161s
+2026-12-14 10:41:42 Ciclo local body_05
+2026-12-14 10:41:42 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.187s
+2026-12-14 10:41:43 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.169s
+2026-12-14 10:43:43 Ciclo local body_06
+2026-12-14 10:43:43 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.223s
+2026-12-14 10:43:43 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.166s
+2026-12-14 10:45:43 Ciclo local body_01
+2026-12-14 10:45:43 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.162s
+2026-12-14 10:45:44 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.173s
+2026-12-14 10:47:44 Ciclo local body_02
+2026-12-14 10:47:44 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.169s
+2026-12-14 10:47:44 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.166s
+2026-12-14 10:49:44 Ciclo local body_03
+2026-12-14 10:49:44 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.168s
+2026-12-14 10:49:45 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 10:51:45 Ciclo local body_04
+2026-12-14 10:51:45 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.162s
+2026-12-14 10:51:45 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.158s
+2026-12-14 10:53:45 Ciclo local body_05
+2026-12-14 10:53:45 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.174s
+2026-12-14 10:53:45 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.169s
+2026-12-14 10:55:46 Ciclo local body_06
+2026-12-14 10:55:46 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.165s
+2026-12-14 10:55:46 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.164s
+2026-12-14 10:57:46 Ciclo local body_01
+2026-12-14 10:57:46 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.200s
+2026-12-14 10:57:46 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.171s
+2026-12-14 10:59:46 Ciclo local body_02
+2026-12-14 10:59:47 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.177s
+2026-12-14 10:59:47 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.175s
+2026-12-14 11:01:47 Ciclo local body_03
+2026-12-14 11:01:47 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 11:01:47 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.167s
+2026-12-14 11:03:47 Ciclo local body_04
+2026-12-14 11:03:48 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.166s
+2026-12-14 11:03:48 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.165s
+2026-12-14 11:05:48 Ciclo local body_05
+2026-12-14 11:05:48 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.234s
+2026-12-14 11:05:48 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.159s
+2026-12-14 11:07:48 Ciclo local body_06
+2026-12-14 11:07:49 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.184s
+2026-12-14 11:07:49 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.166s
+2026-12-14 11:09:49 Ciclo local body_01
+2026-12-14 11:09:49 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.166s
+2026-12-14 11:09:49 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.165s
+2026-12-14 11:11:49 Ciclo local body_02
+2026-12-14 11:11:50 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.707s
+2026-12-14 11:11:51 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.444s
+2026-12-14 11:13:41 Pai encerrado; auxiliar finalizado.
+2026-12-14 11:13:55 Auxiliar local iniciado. PID=21204 pai=24592
+2026-12-14 11:13:55 Ciclo local body_01
+2026-12-14 11:13:55 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.173s
+2026-12-14 11:13:55 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.166s
+2026-12-14 11:15:55 Ciclo local body_02
+2026-12-14 11:15:55 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.161s
+2026-12-14 11:15:55 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.162s
+2026-12-14 11:17:55 Ciclo local body_03
+2026-12-14 11:17:56 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.194s
+2026-12-14 11:17:56 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.161s
+2026-12-14 11:19:56 Ciclo local body_04
+2026-12-14 11:19:56 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.188s
+2026-12-14 11:19:56 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 11:21:05 Pai encerrado; auxiliar finalizado.
+2026-12-14 11:36:45 Auxiliar local iniciado. PID=15188 pai=5988
+2026-12-14 11:36:45 Ciclo local body_01
+2026-12-14 11:36:45 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.169s
+2026-12-14 11:36:45 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.165s
+2026-12-14 11:38:45 Ciclo local body_02
+2026-12-14 11:38:45 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.164s
+2026-12-14 11:38:46 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.165s
+2026-12-14 11:40:46 Ciclo local body_03
+2026-12-14 11:40:46 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.169s
+2026-12-14 11:40:46 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.168s
+2026-12-14 11:42:46 Ciclo local body_04
+2026-12-14 11:42:46 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 11:42:47 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.169s
+2026-12-14 11:44:47 Ciclo local body_05
+2026-12-14 11:44:47 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.186s
+2026-12-14 11:44:47 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.162s
+2026-12-14 11:46:47 Ciclo local body_06
+2026-12-14 11:46:47 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.177s
+2026-12-14 11:46:47 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.164s
+2026-12-14 11:48:48 Ciclo local body_01
+2026-12-14 11:48:48 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.170s
+2026-12-14 11:48:48 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.163s
+2026-12-14 11:50:48 Ciclo local body_02
+2026-12-14 11:50:48 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.175s
+2026-12-14 11:50:48 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.164s
+2026-12-14 11:52:48 Ciclo local body_03
+2026-12-14 11:52:49 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.178s
+2026-12-14 11:52:49 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.162s
+2026-12-14 11:54:49 Ciclo local body_04
+2026-12-14 11:54:49 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.164s
+2026-12-14 11:54:49 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.169s
+2026-12-14 11:56:49 Ciclo local body_05
+2026-12-14 11:56:50 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.168s
+2026-12-14 11:56:50 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.164s
+2026-12-14 11:58:50 Ciclo local body_06
+2026-12-14 11:58:50 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 11:58:50 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.171s
+2026-12-14 12:00:50 Ciclo local body_01
+2026-12-14 12:00:51 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.164s
+2026-12-14 12:00:51 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.171s
+2026-12-14 12:02:51 Ciclo local body_02
+2026-12-14 12:02:51 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.160s
+2026-12-14 12:02:51 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.172s
+2026-12-14 12:04:51 Ciclo local body_03
+2026-12-14 12:04:51 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.166s
+2026-12-14 12:04:52 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.161s
+2026-12-14 12:06:52 Ciclo local body_04
+2026-12-14 12:06:52 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.166s
+2026-12-14 12:06:52 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.161s
+2026-12-14 12:08:52 Ciclo local body_05
+2026-12-14 12:08:52 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.165s
+2026-12-14 12:08:53 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 12:10:53 Ciclo local body_06
+2026-12-14 12:10:53 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.166s
+2026-12-14 12:10:53 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.186s
+2026-12-14 12:12:53 Ciclo local body_01
+2026-12-14 12:12:53 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.161s
+2026-12-14 12:12:54 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.166s
+2026-12-14 12:14:54 Ciclo local body_02
+2026-12-14 12:14:54 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.164s
+2026-12-14 12:14:54 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.169s
+2026-12-14 12:16:54 Ciclo local body_03
+2026-12-14 12:16:54 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 12:16:55 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.164s
+2026-12-14 12:18:55 Ciclo local body_04
+2026-12-14 12:18:55 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.169s
+2026-12-14 12:18:55 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.171s
+2026-12-14 12:20:55 Ciclo local body_05
+2026-12-14 12:20:55 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.162s
+2026-12-14 12:20:56 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.183s
+2026-12-14 12:22:56 Ciclo local body_06
+2026-12-14 12:22:56 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.168s
+2026-12-14 12:22:56 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.170s
+2026-12-14 12:24:56 Ciclo local body_01
+2026-12-14 12:24:57 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 1.175s
+2026-12-14 12:24:58 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.170s
+2026-12-14 12:26:58 Ciclo local body_02
+2026-12-14 12:26:58 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.171s
+2026-12-14 12:26:58 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.174s
+2026-12-14 12:28:58 Ciclo local body_03
+2026-12-14 12:28:58 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.193s
+2026-12-14 12:28:59 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 12:30:59 Ciclo local body_04
+2026-12-14 12:30:59 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.160s
+2026-12-14 12:30:59 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.171s
+2026-12-14 12:32:59 Ciclo local body_05
+2026-12-14 12:32:59 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.162s
+2026-12-14 12:32:59 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.169s
+2026-12-14 12:34:59 Pai encerrado; auxiliar finalizado.
+2026-12-14 12:42:30 Auxiliar local iniciado. PID=24276 pai=16856
+2026-12-14 12:42:30 Ciclo local body_01
+2026-12-14 12:42:30 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.171s
+2026-12-14 12:42:31 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.166s
+2026-12-14 12:44:31 Ciclo local body_02
+2026-12-14 12:44:31 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.169s
+2026-12-14 12:44:31 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.170s
+2026-12-14 12:46:31 Ciclo local body_03
+2026-12-14 12:46:31 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.175s
+2026-12-14 12:46:32 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.172s
+2026-12-14 12:48:32 Ciclo local body_04
+2026-12-14 12:48:32 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 12:48:32 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.162s
+2026-12-14 12:50:19 Pai encerrado; auxiliar finalizado.
+2026-12-14 12:50:29 Auxiliar local iniciado. PID=26336 pai=18924
+2026-12-14 12:50:29 Ciclo local body_01
+2026-12-14 12:50:29 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.163s
+2026-12-14 12:50:29 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.168s
+2026-12-14 12:52:30 Ciclo local body_02
+2026-12-14 12:52:30 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.171s
+2026-12-14 12:52:30 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.171s
+2026-12-14 12:54:30 Ciclo local body_03
+2026-12-14 12:54:30 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.169s
+2026-12-14 12:54:30 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.167s
+2026-12-14 12:56:30 Ciclo local body_04
+2026-12-14 12:56:31 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.169s
+2026-12-14 12:56:31 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.160s
+2026-12-14 12:58:31 Ciclo local body_05
+2026-12-14 14:10:18 Auxiliar local iniciado. PID=26460 pai=25724
+2026-12-14 14:10:18 Ciclo local body_01
+2026-12-14 14:10:19 POST http://206.0.29.192:9001/set-auth -> HTTP 200; 0.171s
+2026-12-14 14:10:19 GET http://206.0.29.192:9001/get-auth-status -> HTTP 200; 0.169s
+2026-12-14 14:10:35 Pai encerrado; auxiliar finalizado.

@@ -1,0 +1,31 @@
+CreatorCycle v1.2 — Cheffenia, baseado no ChampionCycle v10.10
+
+INSTALACAO
+1. Feche apenas o OpenKore do Creator. Faca backup do config.txt, sys.txt e timeouts.txt.
+2. Copie a pasta plugins/CreatorCycle deste ZIP para a raiz do OpenKore do Creator.
+3. Mescle UM dos exemplos de config (facil/hard) no seu control/config.txt, substituindo chaves existentes. Nao copie o config do Champion. Mantenha championCycle 0; desative os outros attackSkillSlot. Com loadPlugins 2, acrescente CreatorCycle a loadPlugins_list; com loadPlugins 1, normalmente nao e preciso.
+4. Mescle ai_attack_after_skill 0.05 no timeouts.txt do Creator. Este valor reduz apenas a espera adicional local, nao altera o limite do servidor. Aumente se houver falhas de habilidade; nunca use envio bruto em loop.
+5. Confira o mon_control.txt do Creator (na Facil a selecao segue a IA nativa). Na Hard, a lista inicial e Kiel 1733/1734, Eremes 1647, Harword 1648; ajuste creatorCycleHardTargets conforme desejar. A lista precisa ser distinta das listas de fuga.
+6. Execute perl openkore.pl. O Creator usa a Curandeira e o Guardiao, sem Zen/Furia. Pagamento apenas em Zeny e com preco validado, sem repeticao em caso de incerteza. Os menus desconhecidos e uma confirmacao Hard nao validada pausam a rotina, tal como na base v10.10.
+
+COMBATE
+Terror Acido (AM_ACIDTERROR, ID 230, nivel 5) e a escolha inicial. Alcance padrao de 9 celulas; confira o alcance real do seu servidor. O slot nativo repete a habilidade sem limite de usos, conforme a AI e as respostas do servidor. A Hard conserva o alvo enquanto a fila de ataque continua, sem o antigo limite total de 8 s quando ja em alcance. O limite de 8 s permanece para aproximacao. Nenhuma velocidade exata e garantida. A Facil usa IA AUTO; Hard usa MANUAL. O plugin respeita AI OFF no ciclo principal.
+Se sua habilidade for Bomba Acida, altere creatorCycleSkillID para 490 e o slot para CR_ACIDDEMONSTRATION, lvl 10 (ou o nivel aprendido). Verifique frascos necessarios. O controle inicial de estoque verifica somente o catalisador configurado (Acid Bottle 7136); nao repoe estoque automaticamente. Se faltar, pausa para reposicao manual. Para trocar de modo, pare o CreatorCycle, altere lockMap, creatorCycleCheffeniaMap e creatorCycleCheffeniaPriceZeny juntos e reative. Use conf creatorCycle 0, depois conf creatorCycle 1 para reiniciar apos uma pausa (quando permitido pelo servidor).
+
+TESTES E LIMITACOES
+A v1.1 foi validada com dependencias simuladas; consulte o resumo de testes da entrega. Nao testado em servidor real nem no cliente personalizado. Os menus, o inventario, as distancias, o ritmo de casts e os tempos de resposta precisam de validacao em jogo. Nao inclui nem modifica plugins HTTP, autenticacao, CAPTCHA ou mecanismos de seguranca. Use apenas em ambientes onde a automacao seja permitida.
+
+NOVIDADES V1.1 — BUFFS E MORTE
+Mescle config_buffs_e_morte.txt se ja usa a v1.0. Os exemplos completos facil/hard ja incluem essas chaves.
+Os dois buffs sao exigidos por padrao: EFST_POEMBRAGI (Poem of Bragi) e EFST_SERVICEFORYOU (Service For You). A espera acontece apos o healer, antes de abrir o dialogo de entrada. O plugin nao controla o bardo ou a odalisca; os buffs devem chegar por meios normais do jogo. Se o buff expirar durante o dialogo de entrada, o dialogo em andamento nao e interrompido; a presenca dos buffs e reavaliada ao chegar no mapa, antes de liberar o combate.
+Require = exige na entrada. ReturnOn...End = retorna se estiver ausente em combate e tambem exige na entrada, evitando ciclos infinitos de retorno. Para dispensar completamente um buff, configure ambas as chaves correspondentes com 0.
+BuffWaitTimeout 60 pausa a rotina apos 60s sem ambos os buffs exigidos; 0 aguarda indefinidamente. Depois de corrigir o problema, reative com creatorCycle 0 e 1. BuffPollInterval 0.25 controla somente a espera na cidade, nao a velocidade de ataque.
+Morte: respawn apos 3s e nova tentativa apos 10s, se habilitado, seguida de preparo e verificacao de buffs. Nao altera a logica de pagamento, ataque ou plugins de seguranca.
+
+VERSAO 1.2: RECUPERACAO DE DIALOGO
+Substitua somente plugins/CreatorCycle/CreatorCycle.pl (faca backup). Mescle config_retry.txt no control/config.txt.
+3 novas tentativas alem da inicial, intervalo de 2 segundos; 0 desabilita. O contador zera na entrada confirmada ou reinicio explicito.
+Timeout/fechamento sem pagamento: cancela dialogo ainda aberto pelo comando normal e aguarda antes de iniciar outro. Se outro dialogo estiver ativo, ou houver debito/pagamento incerto, pausa.
+Menus desconhecidos continuam causando pausa. Protecao de pagamento original preservada.
+Creator: verifica buffs novamente antes de cada entrada. Nao altera combate, HTTP, autenticacao ou CAPTCHA.
+Use somente onde automacao e permitida. Validacao simulada, nao testada no servidor.

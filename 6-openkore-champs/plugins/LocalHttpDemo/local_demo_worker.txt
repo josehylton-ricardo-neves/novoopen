@@ -1,0 +1,74 @@
+# Perl script, intentionally .txt so OpenKore does not auto-load it as a plugin.
+use strict;
+use warnings;
+use FindBin qw($Bin);
+use File::Spec;
+use lib $Bin;
+use LocalDemoValidator qw(load_demo validate_demo);
+use HTTP::Tiny;
+use Time::HiRes qw(time sleep);
+use POSIX qw(strftime);
+
+open STDOUT, '>>', File::Spec->catfile($Bin, 'local_demo.log') or die $!;
+open STDERR, '>&', \*STDOUT or die $!;
+$| = 1;
+sub logline { print strftime('%Y-%m-%d %H:%M:%S', localtime), ' ', @_, "\n"; }
+my $parent = shift // '';
+die "PID pai invalido\n" unless $parent =~ /\A[1-9][0-9]*\z/;
+my $parent_handle;
+if ($^O eq 'MSWin32') {
+    require Win32::Process;
+    unless (Win32::Process::Open($parent_handle, $parent, 0)) {
+        logline('Pai indisponivel; encerrando.'); exit 0;
+    }
+}
+sub parent_alive {
+    if ($^O eq 'MSWin32') {
+        my $code;
+        return $parent_handle->GetExitCode($code) && $code == 259;
+    }
+    return getppid() == $parent && kill(0, $parent);
+}
+sub wait_parent {
+    my ($secs) = @_;
+    my $until = time + $secs;
+    while (parent_alive()) {
+        my $left = $until - time;
+        return 1 if $left <= 0;
+        sleep($left < 0.25 ? $left : 0.25);
+    }
+    return 0;
+}
+my $c = eval { validate_demo(load_demo(File::Spec->catfile($Bin, 'httpMapHook.json'))) };
+
+unless ($c->{enabled}) { logline('Teste desativado.'); exit 0; }
+
+logline("Auxiliar local iniciado. PID=$$ pai=$parent");
+
+my $http = HTTP::Tiny->new(timeout => $c->{timeout_seconds}, max_redirect => 0,
+    proxy => undef, http_proxy => undef, https_proxy => undef, no_proxy => '127.0.0.1', max_size => 4096);
+	
+sub demo_request {
+    my ($method, $url, $headers, $body) = @_;
+    return unless parent_alive();
+    my $t = time;
+    my %opts = (headers => $headers);
+    $opts{content} = $body if defined $body && $body ne '';
+    my $r = eval { $http->request($method,$url,\%opts) };
+    if ($r) { logline(sprintf('%s %s -> HTTP %s; %.3fs', $method,$url,$r->{status},time-$t)); }
+    else { logline(sprintf('%s erro; %.3fs', $method,time-$t)); }
+}
+
+my $i = 0;
+if (wait_parent($c->{start_delay_seconds})) {
+    while (parent_alive()) {
+        my $b = $c->{bodies}[$i];
+        logline('Ciclo local ', $b->{name});
+        demo_request($c->{request1}{method}, $c->{request1}{url}, $c->{request1}{headers}, $b->{body});
+        last unless wait_parent($c->{delay_ms}/1000);
+        demo_request($c->{request2}{method}, $c->{request2}{url}, $c->{request2}{headers}, $b->{body});
+        $i = ($i+1) % @{$c->{bodies}};
+        last unless wait_parent($c->{interval_seconds});
+    }
+}
+logline('Pai encerrado; auxiliar finalizado.');

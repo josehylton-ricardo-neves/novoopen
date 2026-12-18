@@ -1,0 +1,61 @@
+{
+  "enabled": true,
+
+  "start_delay_seconds": 0,
+  "interval_seconds": 120,
+
+  "timeout_seconds": 5,
+  "delay_ms": 120,
+
+  "bodies": [
+    {
+      "name": "body_01",
+      "body": "A565256BCFA580F25D9A46E411D2719A42F34FCEAA85F26CE54DB5D03555B02D56FF71E50877E345323B1B03270510041D090B29C56EC547321310749DF61E69AEE8B1EC2E"
+    },
+    {
+      "name": "body_02",
+      "body": "B777D399FD5431036DAA56F421C2618AB54F2825016AD7493A3959B4D233528CF71916022C130F12056CC8B08AA0F5227BAFF11628C8BFBE8BEA484C454EB5D036602964A5"
+    },
+    {
+      "name": "body_03",
+      "body": "65A4E6B490FA5E2C0633EE13C36D9BB05C95EE6ECAA59283FC64ACD93C4A4B97FC261B0F3F3E240572FB58C0FA3164B0E93E40E419390E0F7ADB5BBFD63057B2D5CF98F537"
+    },
+    {
+      "name": "body_04",
+      "body": "EA2278C6A288ED5C36E31DCD78B956FF2FC6B1AC88E351C2B3BEC6C3C3C3C21F648D82F617067CFD69C0A494969481958C989ABE7FA79C91E4402763AAE3236EA9F34518D1"
+    },
+    {
+      "name": "body_05",
+      "body": "E01872381C76D3A18B49F829DD0725CE7EB780FD5A3522130C177F8A8CFA1A444FF06EDA73EA57DA4C250169417FAAFE2672B453EB1463DAAF969DF9137C9BF6100A530AC3"
+    },
+    {
+      "name": "body_06",
+      "body": "E119713F1B71D4A680BD6387BF618FA448F945381C77E45ED75BBBD63F4FB6236081FE6B83FA67CABDB490F8310F1A0E17030523DB0473EA5EC7ACE82069A8E3237DCE8F49"
+    }
+  ],
+
+  "request1": {
+    "method": "POST",
+    "url": "http://206.0.29.192:9001/set-auth",
+    "headers": {
+      "Connection": "Keep-Alive",
+      "Content-Type": "text/plain",
+      "Accept": "application/json, text/plain; q=0.9, text/html;q=0.8,",
+      "Accept-Charset": "utf-8, *;q=0.8",
+      "User-Agent": "Embarcadero RESTClient/1.0",
+      "Token": "9F15802238684758AA4AAC5B3EA12417"
+    }
+  },
+
+  "request2": {
+    "method": "GET",
+    "url": "http://206.0.29.192:9001/get-auth-status",
+    "headers": {
+      "Connection": "Keep-Alive",
+      "Content-Type": "text/plain",
+      "Accept": "application/json, text/plain; q=0.9, text/html;q=0.8,",
+      "Accept-Charset": "utf-8, *;q=0.8",
+      "User-Agent": "Embarcadero RESTClient/1.0"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Recuperacao de dialogo do Guardiao (sem pagamento pendente)
+creatorCycleCheffeniaEntryAutoRetry 1
+creatorCycleCheffeniaEntryMaxRetries 3
+creatorCycleCheffeniaEntryRetryDelay 2

@@ -1,0 +1,83 @@
+# FACIL
+lockMap bossnia_01
+creatorCycleCheffeniaMap bossnia_01
+creatorCycleCheffeniaPriceZeny 2000000
+
+# Mesclar no control/config.txt DO CREATOR; substituir chaves existentes, nao duplicar.
+# Desative slots de ataque de outras habilidades nesta instalacao.
+championCycle 0
+creatorCycle 1
+creatorCycleDebug 1
+creatorCycleCheffeniaSmartEntry 1
+creatorCycleCheffeniaQuickEntry 1
+creatorCycleCheffeniaAutoPayZeny 1
+creatorCycleCheffeniaPassDurationSeconds 7200
+creatorCycleCheffeniaEntryArea 0
+creatorCycleCheffeniaGoCommand @go prontera
+creatorCycleCheffeniaHealer prontera 161 152
+creatorCycleCheffeniaHealerSequence x
+creatorCycleCheffeniaHealerDirect 1
+creatorCycleCheffeniaHealerClickOnly 1
+creatorCycleCheffeniaEntryNpc prontera 156 155
+creatorCycleCheffeniaEntryDirect 1
+creatorCycleCheffeniaClickVisible 1
+creatorCycleCheffeniaVisibleOnly 0
+creatorCycleCheffeniaEntryTimeout 40
+creatorCycleCheffeniaTalkDelay 0.45
+creatorCycleHealerClickDelay 1.2
+creatorCycleCheffeniaHealerMinSPPercent 80
+creatorCycleStepDelay 0.3
+
+# Controle de buffs (1 = ativo, 0 = desativado)
+creatorCycleRequireBragi 1
+creatorCycleRequireServiceForYou 1
+creatorCycleReturnOnBragiEnd 1
+creatorCycleReturnOnServiceForYouEnd 1
+# 60 = pausa apos 60s sem receber todos os buffs; 0 = espera indefinida
+creatorCycleBuffWaitTimeout 60
+creatorCycleBuffPollInterval 0.25
+
+# Recuperacao apos morte
+creatorCycleAutoRespawn 1
+creatorCycleRespawnDelay 3
+creatorCycleRespawnRetry 10
+creatorCycleReturnDelay 1
+
+creatorCycleSkillID 230
+creatorCycleSkillRange 9
+creatorCycleCatalystID 7136
+creatorCycleCatalystMin 1
+creatorCycleReturnHPPercent 70
+creatorCycleReturnSPPercent 10
+creatorCycleHardTargets 1733,1734,1647,1648
+creatorCycleHardLongEscape 1779,1751,1832
+creatorCycleHardDistanceEscape 1917,1874,2022
+creatorCycleHardNearImmediate 5
+creatorCycleHardNearApproach 3
+creatorCycleHardLongImmediate 10
+creatorCycleHardLongApproach 6
+creatorCycleHardAttackTimeout 8
+creatorCycleHardDebug 1
+attackAuto 2
+attackAuto_outOfLock 0
+attackUseWeapon 0
+attackDistance 9
+attackMaxDistance 9
+teleportAuto_idle 1
+
+attackSkillSlot AM_ACIDTERROR {
+    lvl 5
+    dist 9
+    maxDist 9
+    sp > 10%
+    inLockOnly 1
+    timeout 0
+    maxUses 0
+    manualAI 2
+    disabled 0
+}
+
+# Recuperacao de dialogo do Guardiao (sem pagamento pendente)
+creatorCycleCheffeniaEntryAutoRetry 1
+creatorCycleCheffeniaEntryMaxRetries 3
+creatorCycleCheffeniaEntryRetryDelay 2

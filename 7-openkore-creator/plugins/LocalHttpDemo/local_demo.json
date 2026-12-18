@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "start_delay_seconds": 0,
+  "interval_seconds": 120,
+  "timeout_seconds": 5,
+  "delay_ms": 120,
+  "bodies": [
+    {"name": "body_01", "body": "teste local 1"},
+    {"name": "body_02", "body": "teste local 2"},
+    {"name": "body_03", "body": "teste local 3"}
+  ],
+  "request1": {
+    "method": "POST",
+    "url": "http://127.0.0.1:18765/demo/submit",
+    "headers": {"Content-Type": "text/plain", "User-Agent": "LocalHttpDemo/1.0"}
+  },
+  "request2": {
+    "method": "GET",
+    "url": "http://127.0.0.1:18765/demo/status",
+    "headers": {"Accept": "application/json", "User-Agent": "LocalHttpDemo/1.0"}
+  }
+}
